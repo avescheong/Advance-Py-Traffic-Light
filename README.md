@@ -1,5 +1,7 @@
 # 🚦 Argon Traffic Light Python — Pro Edition
 
+> 🌐 **Part of the [avescheong Unified Ecosystem Hub](https://avescheong.github.io/GitHub_Aves_Cheong/)** — explore the live interactive map, 3D Cosmos, and all connected projects.
+
 Argon is an interactive educational learning simulator and cognitive Python environment designed to teach children and beginners autonomous vehicle programming, decision logic, and computer science concepts.
 
 ---
